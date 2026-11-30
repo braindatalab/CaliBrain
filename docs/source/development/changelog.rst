@@ -17,6 +17,8 @@ Version 1.1.1 (unreleased)
 *   [CI] Dependabot only updates the GitHub actions, no longer the Python dependencies.
 *   [DOCS] The arXiv preprint is listed in ``CITATION.cff``, ``.zenodo.json``, and the
     citation page, and PyPI shows more classifiers.
+*   [ENHANCEMENT] Editor settings, old result figures, and an unused logo are no longer
+    part of the repository.
 
 Version 1.1.0 (2026-11-20)
 --------------------------
