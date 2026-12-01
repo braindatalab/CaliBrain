@@ -64,7 +64,7 @@ dev = [
 ]
 
 docs = [
-    "sphinx>=5.0.0,<8.0.0",
+    "sphinx>=5.0.0,<9.0.0",
     "docutils>=0.18,<0.22",
     "pydata-sphinx-theme>=0.13.0",
     "sphinx-autodoc-typehints>=1.19.0",
