@@ -48,7 +48,7 @@ jobs:
         run: sh container/smoke_test.sh "docker run --rm calibrain:check" "$CALIBRAIN_VERSION"
 
       - name: Install Apptainer
-        uses: eWaterCycle/setup-apptainer@v2
+        uses: eWaterCycle/setup-apptainer@v3
 
       - name: Test the image with Apptainer
         run: sh container/smoke_test.sh "sudo apptainer exec docker-daemon:calibrain:check" "$CALIBRAIN_VERSION"
